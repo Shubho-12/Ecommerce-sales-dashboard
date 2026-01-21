@@ -75,7 +75,7 @@ Sales managers
 E-commerce stakeholders
 to quickly gain insights into sales performance and support strategic decision-making.
 
-Dashboar images 
+Dashbord images 
 1. ![ecommerce1](https://github.com/user-attachments/assets/9f6a2ffb-dc6c-40a2-966a-b72557dcb29f)
 2. ![ecommerce2](https://github.com/user-attachments/assets/f0fb1a7b-82eb-42b3-83f7-715163da871a)
 
